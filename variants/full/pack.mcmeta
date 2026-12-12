@@ -1,0 +1,12 @@
+{
+  "pack": {
+    "description": "Fluent Emoji 3D 96x (Full - Includes BMP Text Symbols)",
+    "min_format": 64,
+    "max_format": 999,
+    "pack_format": 75,
+    "supported_formats": [
+      46,
+      999
+    ]
+  }
+}
